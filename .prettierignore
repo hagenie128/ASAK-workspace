@@ -3,7 +3,7 @@ dist/
 build/
 coverage/
 
-ASAK-backend/target/
+ASAK-back/target/
 frontend/node_modules/
 frontend/dist/
 

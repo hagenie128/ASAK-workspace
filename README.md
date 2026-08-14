@@ -9,7 +9,8 @@
 | `ASAK` | 중앙 문서 + 데이터 | [`hagenie128/ASAK`](https://github.com/hagenie128/ASAK) |
 | `ASAK-Kiosk` | 주문 키오스크 | [`hagenie128/ASAK-Kiosk`](https://github.com/hagenie128/ASAK-Kiosk) |
 | `ASAK-Admin` | 관리자 | [`hagenie128/ASAK_Admin`](https://github.com/hagenie128/ASAK_Admin) |
-| `ASAK-back` | 백엔드 | [`hagenie128/ASAK-back`](https://github.com/hagenie128/ASAK-back) |
+| `ASAK-back` | 백엔드 | [`nayeon0828/ASAK-backend`](https://github.com/nayeon0828/ASAK-backend) |
+| `ASAK-skill` | 에이전트 스킬·설치 패키지 | [`hagenie128/ASAK-skill`](https://github.com/hagenie128/ASAK-skill) |
 
 ## 어디부터 보나
 
@@ -32,7 +33,7 @@
 
 ## Git
 
-상위 `ASAK-workspace`는 `.gitmodules`로 네 프로젝트를 gitlink합니다. **코드 변경은 하위 폴더에서** 커밋·푸시하세요.
+상위 `ASAK-workspace`는 `.gitmodules`로 다섯 독립 저장소를 gitlink합니다. **코드 변경은 하위 폴더에서** 커밋·푸시하세요.
 
 ```powershell
 cd C:\ASAK-workspace\ASAK-Kiosk   # 또는 Admin / back / ASAK
@@ -43,3 +44,15 @@ git push
 ```
 
 워크스페이스 메타(README, ui-index, submodule SHA)만 루트에서 커밋합니다.
+
+## ASAK Agent Kit
+
+에이전트 스킬·설치 패키지는 독립 저장소인 **`ASAK-skill/`** 에서 관리합니다.
+
+| 목적 | 경로 |
+| --- | --- |
+| 시작 | [`ASAK-skill/README.md`](ASAK-skill/README.md) · [`ASAK-skill/docs/START_HERE.md`](ASAK-skill/docs/START_HERE.md) |
+| 스킬 원본 | `ASAK-skill/sources/skills/` |
+| 도구별 패키지 | `ASAK-skill/packages/` |
+| 설치기 | `ASAK-skill/installers/install-asak.cmd` |
+| 동기화 | `ASAK-skill/scripts/sync-skills.ps1` |

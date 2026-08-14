@@ -1,6 +1,6 @@
 # 워크스페이스 루트 폴더 지도
 
-> 갱신: **2026-07-20** · 비슷한 내용이 **여러 폴더에 조금씩 다르게** 있는 이유를 정리합니다.  
+> 갱신: **2026-08-14** · 비슷한 내용이 **여러 폴더에 조금씩 다르게** 있는 이유를 정리합니다.
 > 구현할 때는 **정본 한곳**만 보세요.
 
 ## 루트에서 무엇을 쓰나
@@ -11,11 +11,10 @@
 | [`ASAK/docs/product_bible/`](ASAK/docs/product_bible/) | 제품·API·화면 정본 | ✅ `#canonical` | Pack README 먼저 |
 | `ASAK-Kiosk/` | 키오스크 코드 + 로컬 메모 | `#repo-local` | 계약은 Bible/Canonical |
 | `ASAK-Admin/` | 관리자 코드 + 로컬 메모 | `#repo-local` | Admin 구현 정본 저장소 |
-| `ASAK-back/` | 백엔드 코드 | `#repo-local` | Pack 11 |
-| `asak-agent-kit/` | 에이전트 스킬 **배포 원본** | 도구용 | |
-| `.agents/` · `.claude/` | 스킬 **실행본** | 도구용 | kit와 동일 15개 |
-| `AGENTS.md` · `CLAUDE.md` | 에이전트 공통 지침 | `#current` | |
-| `docs/` | → ASAK/docs stub | stub | |
+| `ASAK-back/` | 백엔드 코드 | `#repo-local` | Pack 11 · 원격은 `ASAK-backend` |
+| `ASAK-skill/` | 에이전트 스킬 **원본·배포본·설치기** | 도구용 | 독립 서브모듈 |
+| `.agents/` · `.claude/` | 스킬 **실행본** | 도구용 | 로컬만 |
+| `.cursor/skills` | Cursor 스킬 실행 경로 | 도구용 | `ASAK-skill/packages/cursor/.cursor/skills` 기준 |
 
 ## “비슷한 문서” → 어디를 정본으로
 
@@ -28,6 +27,7 @@
 | Figma 실행 | [design/README](ASAK/docs/design/README.md) 실행 스택 | `_archive/figma-plans-2026-07-17/` |
 | Figma↔코드 | [ui-index.md](ui-index.md) | repo figma handoff |
 | API 필드 | Bible + Canonical | wiki rest-api = legacy path 보존 |
+| 스킬 문서 | `ASAK-skill/sources/skills/` | `ASAK-skill/packages/*`는 동기화 복제본 |
 
 ## ASAK/docs 2026-07-20 정리
 
@@ -42,6 +42,7 @@
 
 - `product_bible` Pack 본문
 - `.agents` / `.claude` 스킬
+- `ASAK-skill/` 원본·패키지는 `ASAK-skill/scripts/sync-skills.ps1`로만 맞춤
 - `docs/notion`, `worklog/daily` (스크립트 입력)
 
 태그·KEEP 목록: [`ASAK/docs/document-tag-index-2026-07-20.md`](ASAK/docs/document-tag-index-2026-07-20.md)

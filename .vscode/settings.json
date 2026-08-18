@@ -12,6 +12,15 @@
   ],
   "scm.alwaysShowRepositories": true,
   "scm.repositories.visible": 10,
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true
+  },
   "java.compile.nullAnalysis.mode": "automatic",
   "java.jdt.ls.java.home": "C:\\Program Files\\Zulu\\zulu-25",
   "java.configuration.runtimes": [
@@ -22,7 +31,8 @@
     },
     {
       "name": "JavaSE-21",
-      "path": "C:\\java\\zulu21.50.19-ca-jdk21.0.11-win_x64"
+      "path": "C:\\Program Files\\Zulu\\zulu-21"
     }
-  ]
+  ],
+  "java.configuration.updateBuildConfiguration": "interactive"
 }

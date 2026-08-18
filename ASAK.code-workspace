@@ -8,7 +8,7 @@
     { "name": "ASAK-skill", "path": "ASAK-skill" }
   ],
   "settings": {
-    "git.autoRepositoryDetection": true,
+    "git.autoRepositoryDetection": "subFolders",
     "git.detectSubmodules": true,
     "git.detectSubmodulesLimit": 10,
     "git.repositoryScanMaxDepth": 3,

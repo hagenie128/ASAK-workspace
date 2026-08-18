@@ -1,0 +1,28 @@
+{
+  "git.autoRepositoryDetection": "subFolders",
+  "git.detectSubmodules": true,
+  "git.detectSubmodulesLimit": 10,
+  "git.repositoryScanMaxDepth": 3,
+  "git.scanRepositories": [
+    "ASAK",
+    "ASAK-Kiosk",
+    "ASAK-Admin",
+    "ASAK-back",
+    "ASAK-skill"
+  ],
+  "scm.alwaysShowRepositories": true,
+  "scm.repositories.visible": 10,
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.jdt.ls.java.home": "C:\\Program Files\\Zulu\\zulu-25",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "C:\\Program Files\\Zulu\\zulu-25",
+      "default": true
+    },
+    {
+      "name": "JavaSE-21",
+      "path": "C:\\java\\zulu21.50.19-ca-jdk21.0.11-win_x64"
+    }
+  ]
+}

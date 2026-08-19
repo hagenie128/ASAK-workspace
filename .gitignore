@@ -23,6 +23,9 @@ tools/
 Thumbs.db
 Desktop.ini
 
+# Google Drive desktop upload cache
+.tmp.driveupload/
+
 # Temp captures & one-off assets at workspace root
 /tmp-*.png
 /asak-food*.png

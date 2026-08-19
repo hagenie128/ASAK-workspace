@@ -51,5 +51,16 @@
   ],
   "todo-tree.tree.grouped": true,
   "todo-tree.tree.flat": true,
-  "todo-tree.tree.sortTagsOnlyViewAlphabetically": false
+  "todo-tree.tree.sortTagsOnlyViewAlphabetically": false,
+  "cSpell.words": [
+    "asak",
+    "diffplug",
+    "jsonwebtoken",
+    "jjwt",
+    "mybatis",
+    "projectlombok",
+    "springdoc",
+    "springframework",
+    "webmvc"
+  ]
 }

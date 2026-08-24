@@ -21,10 +21,6 @@
     "editor.defaultFormatter": "redhat.java",
     "editor.formatOnSave": true
   },
-  "[xml]": {
-    "editor.defaultFormatter": "redhat.vscode-xml",
-    "editor.formatOnSave": true
-  },
   "java.compile.nullAnalysis.mode": "automatic",
   "java.jdt.ls.java.home": "C:\\Program Files\\Zulu\\zulu-25",
   "java.configuration.runtimes": [

@@ -3,6 +3,7 @@
   "git.detectSubmodules": true,
   "git.detectSubmodulesLimit": 10,
   "git.repositoryScanMaxDepth": 3,
+
   "git.scanRepositories": [
     "ASAK",
     "ASAK-Kiosk",
@@ -10,19 +11,29 @@
     "ASAK-back",
     "ASAK-skill"
   ],
+
   "scm.alwaysShowRepositories": true,
   "scm.repositories.visible": 10,
+
   "editor.formatOnSave": true,
   "editor.formatOnPaste": true,
+
   "editor.codeActionsOnSave": {
     "source.organizeImports": "explicit"
   },
+
   "[java]": {
     "editor.defaultFormatter": "redhat.java",
     "editor.formatOnSave": true
   },
+
+  "java.import.gradle.enabled": false,
+  "java.autobuild.enabled": false,
+
   "java.compile.nullAnalysis.mode": "automatic",
+
   "java.jdt.ls.java.home": "C:\\Program Files\\Zulu\\zulu-25",
+
   "java.configuration.runtimes": [
     {
       "name": "JavaSE-25",
@@ -34,7 +45,9 @@
       "path": "C:\\Program Files\\Zulu\\zulu-21"
     }
   ],
+
   "java.configuration.updateBuildConfiguration": "interactive",
+
   "todo-tree.general.tags": [
     "TODO-001", "TODO-002", "TODO-003", "TODO-004", "TODO-005",
     "TODO-006", "TODO-007", "TODO-008", "TODO-009", "TODO-010",
@@ -49,9 +62,11 @@
     "FIXME",
     "BUG"
   ],
+
   "todo-tree.tree.grouped": true,
   "todo-tree.tree.flat": true,
   "todo-tree.tree.sortTagsOnlyViewAlphabetically": false,
+
   "cSpell.words": [
     "asak",
     "diffplug",

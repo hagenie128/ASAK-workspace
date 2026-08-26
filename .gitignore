@@ -47,3 +47,6 @@ dist/
 # Personal study notes (do not push)
 _local_study/
 
+# Independent repo (own remote: github.com/hagenie128/devportfolio) — not a submodule
+/portfolio/
+

@@ -14,6 +14,8 @@ tools/
 # Editor
 .vscode/*
 !.vscode/settings.json
+!.vscode/extensions/
+!.vscode/extensions/asak-mybatis-mapper-formatter/**
 .idea/
 *.swp
 *.swo

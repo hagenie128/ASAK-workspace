@@ -1,0 +1,34 @@
+{
+  "name": "asak-mybatis-mapper-formatter",
+  "displayName": "ASAK MyBatis Mapper Formatter",
+  "description": "Format MyBatis mapper XML on save (AdminCommonCodeMapper style).",
+  "version": "0.0.1",
+  "publisher": "asak",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Formatters"
+  ],
+  "activationEvents": [
+    "onLanguage:xml",
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "asak.mybatisMapper.format",
+        "title": "ASAK: Format MyBatis Mapper XML"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "asak.mybatisMapper.format",
+        "key": "ctrl+shift+m",
+        "when": "editorLangId == xml && editorTextFocus"
+      }
+    ]
+  }
+}

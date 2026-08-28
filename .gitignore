@@ -4,6 +4,7 @@
 .codex/
 .cursor/
 .capture/
+.tmp/
 .tmp-admin-refs/
 _rollback_backup/
 _archive/

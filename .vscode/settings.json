@@ -36,6 +36,15 @@
     "**/mappers/*.xml": "xml"
   },
 
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": ".*[\\\\/]mappers[\\\\/].*\\.xml$",
+        "cmd": "python \"${workspaceFolder}/ASAK-back/scripts/format-mybatis-mapper.py\" \"${file}\""
+      }
+    ]
+  },
+
   "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
   "java.format.settings.profile": "GoogleStyle",
 

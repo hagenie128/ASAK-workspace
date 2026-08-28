@@ -36,11 +36,11 @@ function formatText(scriptPath, content) {
       windowsHide: true,
     });
 
-    let stdout = "";
+    const stdoutChunks = [];
     let stderr = "";
 
     proc.stdout.on("data", (chunk) => {
-      stdout += chunk;
+      stdoutChunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
     });
     proc.stderr.on("data", (chunk) => {
       stderr += chunk;
@@ -48,13 +48,13 @@ function formatText(scriptPath, content) {
     proc.on("error", reject);
     proc.on("close", (code) => {
       if (code === 0) {
-        resolve(stdout);
+        resolve(Buffer.concat(stdoutChunks).toString("utf8"));
         return;
       }
       reject(new Error(stderr.trim() || `formatter exited with code ${code}`));
     });
 
-    proc.stdin.write(content, "utf8");
+    proc.stdin.write(Buffer.from(content, "utf8"));
     proc.stdin.end();
   });
 }

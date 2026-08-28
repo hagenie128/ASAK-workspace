@@ -29,7 +29,11 @@
 
   "[xml]": {
     "editor.defaultFormatter": "redhat.vscode-xml",
-    "editor.formatOnSave": true
+    "editor.formatOnSave": false
+  },
+
+  "files.associations": {
+    "**/mappers/*.xml": "xml"
   },
 
   "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",

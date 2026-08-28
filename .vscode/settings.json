@@ -27,6 +27,19 @@
     "editor.formatOnSave": true
   },
 
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml",
+    "editor.formatOnSave": true
+  },
+
+  "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+  "java.format.settings.profile": "GoogleStyle",
+
+  "redhat.telemetry.enabled": false,
+  "xml.format.maxLineWidth": 120,
+  "xml.format.splitAttributes": "preserve",
+  "xml.format.enforceQuoteStyle": "preserve",
+
   "java.import.gradle.enabled": false,
   "java.autobuild.enabled": false,
 

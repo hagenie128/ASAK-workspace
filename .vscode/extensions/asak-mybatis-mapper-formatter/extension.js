@@ -4,9 +4,10 @@ const path = require("path");
 const fs = require("fs");
 
 function isMapperXml(document) {
+  // 저장 시 자동 포맷은 검증된 CommonCode mapper만 (다른 mapper SQL 깨짐 방지)
   return (
     document.languageId === "xml" &&
-    /[\\/]mappers[\\/][^\\/]+\.xml$/i.test(document.fileName)
+    /[\\/]mappers[\\/]AdminCommonCodeMapper\.xml$/i.test(document.fileName)
   );
 }
 
@@ -29,9 +30,27 @@ function findFormatterScript() {
   return null;
 }
 
+function findPythonExecutable(scriptPath) {
+  const scriptsDir = path.dirname(scriptPath);
+  const venvCandidates = [
+    path.join(scriptsDir, ".venv", "Scripts", "python.exe"),
+    path.join(scriptsDir, ".venv", "bin", "python"),
+  ];
+
+  for (const candidate of venvCandidates) {
+    if (fs.existsSync(candidate)) {
+      return candidate;
+    }
+  }
+
+  return "python";
+}
+
 function formatText(scriptPath, content) {
+  const python = findPythonExecutable(scriptPath);
+
   return new Promise((resolve, reject) => {
-    const proc = cp.spawn("python", [scriptPath, "--stdin"], {
+    const proc = cp.spawn(python, [scriptPath, "--stdin"], {
       stdio: ["pipe", "pipe", "pipe"],
       windowsHide: true,
     });

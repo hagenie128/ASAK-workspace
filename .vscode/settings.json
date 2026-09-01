@@ -17,6 +17,7 @@
 
   "editor.formatOnSave": true,
   "editor.formatOnPaste": true,
+  "editor.multiCursorModifier": "alt",
 
   "editor.codeActionsOnSave": {
     "source.organizeImports": "explicit"
@@ -44,8 +45,9 @@
   "xml.format.splitAttributes": "preserve",
   "xml.format.enforceQuoteStyle": "preserve",
 
-  "java.import.gradle.enabled": false,
-  "java.autobuild.enabled": false,
+  "java.import.gradle.enabled": true,
+  "java.autobuild.enabled": true,
+  "java.import.gradle.wrapper.enabled": true,
   "java.project.resourceFilters": [
     "build",
     "\\.gradle"

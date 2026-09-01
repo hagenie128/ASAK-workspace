@@ -22,6 +22,7 @@
     ],
     "scm.alwaysShowRepositories": true,
     "scm.repositories.visible": 10,
+    "editor.multiCursorModifier": "alt",
     "java.compile.nullAnalysis.mode": "automatic",
     "java.jdt.ls.java.home": "C:\\Program Files\\Zulu\\zulu-25",
     "java.configuration.runtimes": [

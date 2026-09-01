@@ -37,6 +37,7 @@ Desktop.ini
 
 # Logs / env
 *.log
+.venv/
 .env
 .env.*
 !.env.example

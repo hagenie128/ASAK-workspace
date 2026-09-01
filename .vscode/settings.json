@@ -46,6 +46,14 @@
 
   "java.import.gradle.enabled": false,
   "java.autobuild.enabled": false,
+  "java.project.resourceFilters": [
+    "build",
+    "\\.gradle"
+  ],
+  "files.watcherExclude": {
+    "**/ASAK-back/build/**": true,
+    "**/ASAK-back/.gradle/**": true
+  },
 
   "java.compile.nullAnalysis.mode": "automatic",
 
@@ -64,6 +72,11 @@
   ],
 
   "java.configuration.updateBuildConfiguration": "interactive",
+
+  "python.terminal.activateEnvironment": false,
+
+  "powershell.integratedConsole.showOnStartup": false,
+  "powershell.promptToUpdatePowerShell": false,
 
   "todo-tree.general.tags": [
     "TODO-001", "TODO-002", "TODO-003", "TODO-004", "TODO-005",

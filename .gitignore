@@ -54,3 +54,7 @@ _local_study/
 # Independent repo (own remote: github.com/hagenie128/devportfolio) — not a submodule
 /portfolio/
 
+# Local clone aliases (canonical submodule path: ASAK-back)
+/ASAK-backend/
+/asak-agent-kit/
+
